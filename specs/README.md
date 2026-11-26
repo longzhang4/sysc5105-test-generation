@@ -1,3 +1,4 @@
+<!-- AI-assisted: written with Claude Code -->
 # specs
 
 Test design inputs for each technique and program:

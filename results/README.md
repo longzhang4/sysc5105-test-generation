@@ -1,3 +1,4 @@
+<!-- AI-assisted: written with Claude Code -->
 # results
 
 Raw output copied from the tool runs: JaCoCo reports, PIT reports and timing CSV files.

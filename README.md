@@ -1,3 +1,4 @@
+<!-- AI-assisted: written with Claude Code -->
 # SYSC 5105 Project: Automated Test Case Generation
 
 Category-partition, combinatorial and metamorphic testing applied to two programs:
