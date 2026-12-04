@@ -11,17 +11,17 @@ public class QuadraticSolver {
             throw new IllegalArgumentException("coefficients must be finite numbers");
         }
 
-        // B2: a == 0, not a quadratic
+        // B2: a == 0, not a quadratic to check if the equation is still quadratic
         if (a == 0) {
             if (b != 0) {
                 // B3: bx + c = 0
                 return new QuadraticResult(Kind.LINEAR, -c / b, Double.NaN);
             }
             if (c == 0) {
-                // B4: 0 = 0
+                // B4: bx = 0 INFINITE
                 return new QuadraticResult(Kind.INFINITE, Double.NaN, Double.NaN);
             }
-            // B5: 0 = c with c != 0, no solution
+            // B5: 0 = c with c != 0, None
             return new QuadraticResult(Kind.NONE, Double.NaN, Double.NaN);
         }
 
