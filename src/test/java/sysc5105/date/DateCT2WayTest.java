@@ -1,0 +1,19 @@
+
+package sysc5105.date;
+
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvFileSource;
+
+/*
+ * Combinatorial tests, 2-way.
+ * Rows come from: pict src/test/resources/date/ct-model.txt /o:2
+ * Each row is checked by DateCTOracle.
+ */
+class DateCT2WayTest {
+
+    @ParameterizedTest(name = "{0}{1}{2}{3}{4}")
+    @CsvFileSource(resources = "/date/ct-2way.tsv", delimiter = '\t', numLinesToSkip = 1)
+    void row(String year, String dash1, String month, String dash2, String day) {
+        DateCTOracle.checkRow(year, dash1, month, dash2, day);
+    }
+}

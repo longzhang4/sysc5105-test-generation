@@ -29,6 +29,8 @@ The combinatorial test tables are already in the repo. To make them again (run f
 ```
 pict src/test/resources/quadratic/ct-model.txt /o:2 > src/test/resources/quadratic/ct-2way.tsv
 pict src/test/resources/quadratic/ct-model.txt /o:3 > src/test/resources/quadratic/ct-3way.tsv
+pict src/test/resources/date/ct-model.txt /o:2 > src/test/resources/date/ct-2way.tsv
+pict src/test/resources/date/ct-model.txt /o:3 > src/test/resources/date/ct-3way.tsv
 ```
 
 PICT gives the same tables every time for the same model, so `git diff` should show no change.
