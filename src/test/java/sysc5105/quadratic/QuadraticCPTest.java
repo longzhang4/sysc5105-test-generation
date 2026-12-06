@@ -1,9 +1,9 @@
-// AI-assisted: Testing design and coding are done by Roger Zhang, but there are Tool (import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.assertEquals; import static org.junit.jupiter.api.Assertions.assertThrows; import static org.junit.jupiter.api.Assertions.assertTrue;) set up by claude code.
+// AI-assisted: Testing design and coding are done by Roger Zhang, but there are Tool (import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.assertEquals; import static org.junit.jupiter.api.Assertions.fail; import static org.junit.jupiter.api.Assertions.assertTrue;) set up by claude code.
 
 package sysc5105.quadratic;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.fail;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.Test;
@@ -137,21 +137,31 @@ class QuadraticCPTest {
     @Test
     void e1() {
         // a is NaN
-        assertThrows(IllegalArgumentException.class, () -> QuadraticSolver.solve(Double.NaN, 1, 1));
+        try {
+            QuadraticSolver.solve(Double.NaN, 1, 1);
+            fail("expected an error for a = NaN");
+        } catch (IllegalArgumentException e) {
+        }
     }
 
     @Test
     void e2() {
         // b is infinity
-        assertThrows(IllegalArgumentException.class,
-                () -> QuadraticSolver.solve(1, Double.POSITIVE_INFINITY, 1));
+        try {
+            QuadraticSolver.solve(1, Double.POSITIVE_INFINITY, 1);
+            fail("expected an error for b = Infinity");
+        } catch (IllegalArgumentException e) {
+        }
     }
 
     @Test
     void e3() {
         // c is minus infinity
-        assertThrows(IllegalArgumentException.class,
-                () -> QuadraticSolver.solve(1, 1, Double.NEGATIVE_INFINITY));
+        try {
+            QuadraticSolver.solve(1, 1, Double.NEGATIVE_INFINITY);
+            fail("expected an error for c = -Infinity");
+        } catch (IllegalArgumentException e) {
+        }
     }
 
     @Test

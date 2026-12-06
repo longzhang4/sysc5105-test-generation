@@ -1,9 +1,9 @@
-// AI-assisted: Testing design and coding are done by Roger Zhang, but there are Tool (import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.assertEquals; import static org.junit.jupiter.api.Assertions.assertThrows;) set up by claude code.
+// AI-assisted: Testing design and coding are done by Roger Zhang, but there are Tool (import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.assertEquals; import static org.junit.jupiter.api.Assertions.fail;) set up by claude code.
 
 package sysc5105.date;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.fail;
 
 import org.junit.jupiter.api.Test;
 
@@ -27,10 +27,10 @@ import org.junit.jupiter.api.Test;
  *                                                  one more than the days in that month
  *
  * Step 2. Constraints.
- *   - An Error block always throws, whatever the other answers are,
+ * An Error block always throws, whatever the other answers are,
  *     so it is not combined. Each one gets one test, with the other
  *     answers taken from 2023-07-15.
- *   - The kind of year only matters in February, so the special years
+ * The kind of year only matters in February, so the special years
  *     are marked [if Feb]. Other months only use the normal year 2023.
  *
  *
@@ -66,9 +66,7 @@ import org.junit.jupiter.api.Test;
  *   bv2, bv3  year 0001 and 9999
  *   bv4, bv5  month 01 and 12
  *   bv6       day 01
- *   bv7-bv9   day 31 in June, September and November. The code checks
- *             months 4, 6, 9 and 11 one by one, so each 30-day month
- *             gets one test (c6 is April).
+
  */
 
 class DateConverterCPTest {
@@ -80,7 +78,11 @@ class DateConverterCPTest {
 
     // check that a bad input throws an error
     private static void bad(String input) {
-        assertThrows(IllegalArgumentException.class, () -> DateConverter.dateConvert(input));
+        try {
+            DateConverter.dateConvert(input);
+            fail("expected an error for " + input);
+        } catch (IllegalArgumentException e) {
+        }
     }
 
 

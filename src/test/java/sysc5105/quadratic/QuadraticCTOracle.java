@@ -2,7 +2,7 @@
 package sysc5105.quadratic;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.fail;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.util.HashMap;
@@ -72,7 +72,11 @@ final class QuadraticCTOracle {
 
         // a bad value must throw
         if (a1.startsWith("~") || b1.startsWith("~") || c1.startsWith("~")) {
-            assertThrows(IllegalArgumentException.class, () -> QuadraticSolver.solve(a, b, c));
+            try {
+                QuadraticSolver.solve(a, b, c);
+                fail("expected an error for " + a1 + " " + b1 + " " + c1);
+            } catch (IllegalArgumentException e) {
+            }
             return;
         }
 

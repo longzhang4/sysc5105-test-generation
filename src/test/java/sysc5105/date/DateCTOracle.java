@@ -3,7 +3,7 @@
 package sysc5105.date;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.fail;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -51,7 +51,11 @@ final class DateCTOracle {
 
         // a bad value must throw
         if (isBad(y1) || isBad(s1) || isBad(m1) || isBad(s2) || isBad(d1)) {
-            assertThrows(IllegalArgumentException.class, () -> DateConverter.dateConvert(input));
+            try {
+                DateConverter.dateConvert(input);
+                fail("expected an error for " + input);
+            } catch (IllegalArgumentException e) {
+            }
             return;
         }
 
@@ -63,7 +67,11 @@ final class DateCTOracle {
             assertEquals(day + "/" + month + "/" + year, DateConverter.dateConvert(input));
         } else {
             // the day does not exist in that month
-            assertThrows(IllegalArgumentException.class, () -> DateConverter.dateConvert(input));
+            try {
+                DateConverter.dateConvert(input);
+                fail("expected an error for " + input);
+            } catch (IllegalArgumentException e) {
+            }
         }
     }
 

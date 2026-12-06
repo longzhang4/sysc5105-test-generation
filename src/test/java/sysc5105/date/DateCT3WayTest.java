@@ -1,4 +1,3 @@
-// AI-assisted: this test class was written by Claude Code (exception granted by the author).
 
 package sysc5105.date;
 
@@ -14,7 +13,7 @@ class DateCT3WayTest {
 
     @ParameterizedTest(name = "{0}{1}{2}{3}{4}")
     @CsvFileSource(resources = "/date/ct-3way.tsv", delimiter = '\t', numLinesToSkip = 1)
-    void row(String year, String dash1, String month, String dash2, String day) {
+    public void row(String year, String dash1, String month, String dash2, String day) {
         DateCTOracle.checkRow(year, dash1, month, dash2, day);
     }
 }

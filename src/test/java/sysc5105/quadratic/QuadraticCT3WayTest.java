@@ -14,7 +14,7 @@ class QuadraticCT3WayTest {
 
     @ParameterizedTest(name = "a={0}, b={1}, c={2}")
     @CsvFileSource(resources = "/quadratic/ct-3way.tsv", delimiter = '\t', numLinesToSkip = 1)
-    void row(String a, String b, String c) {
+    public void row(String a, String b, String c) {
         QuadraticCTOracle.checkRow(a, b, c);
     }
 }
