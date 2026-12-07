@@ -18,7 +18,7 @@ import sys
 import time
 import xml.etree.ElementTree as ET
 
-# test suites: program, technique, test class
+# test suites: program, technique, test classes (several are joined with commas)
 SUITES = [
     ("quadratic", "CP", "sysc5105.quadratic.QuadraticCPTest"),
     ("quadratic", "CT 2-way", "sysc5105.quadratic.QuadraticCT2WayTest"),
@@ -28,6 +28,10 @@ SUITES = [
     ("date", "CT 2-way", "sysc5105.date.DateCT2WayTest"),
     ("date", "CT 3-way", "sysc5105.date.DateCT3WayTest"),
     ("date", "MT", "sysc5105.date.DateMTTest"),
+    ("quadratic", "all combined", "sysc5105.quadratic.QuadraticCPTest,sysc5105.quadratic.QuadraticCT2WayTest,"
+                                  "sysc5105.quadratic.QuadraticCT3WayTest,sysc5105.quadratic.QuadraticMTTest"),
+    ("date", "all combined", "sysc5105.date.DateConverterCPTest,sysc5105.date.DateCT2WayTest,"
+                             "sysc5105.date.DateCT3WayTest,sysc5105.date.DateMTTest"),
 ]
 
 # PICT runs: program, technique, model file, order
@@ -39,14 +43,17 @@ PICT_RUNS = [
 ]
 
 
-# run one test class and read its time from the surefire report
-def time_suite(test_class):
+# run the test classes and add up their times from the surefire reports
+def time_suite(test_classes):
     subprocess.run(
-        ["./mvnw", "-q", "test", "-Dtest=" + test_class, "-Djacoco.skip=true"],
+        ["./mvnw", "-q", "test", "-Dtest=" + test_classes, "-Djacoco.skip=true"],
         check=True, stdout=subprocess.DEVNULL,
     )
-    report = "target/surefire-reports/TEST-" + test_class + ".xml"
-    return float(ET.parse(report).getroot().get("time"))
+    total = 0.0
+    for cls in test_classes.split(","):
+        report = "target/surefire-reports/TEST-" + cls + ".xml"
+        total += float(ET.parse(report).getroot().get("time"))
+    return total
 
 
 # run PICT once and measure the wall-clock time, the output is thrown away
@@ -95,13 +102,13 @@ def main():
     with open(os.path.join(out, "timing-summary.csv"), "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["program", "technique", "runs", "mean", "stdev", "min", "max"])
-        print("%-10s %-11s %8s %8s %8s %8s" % ("program", "technique", "mean", "stdev", "min", "max"))
+        print("%-10s %-13s %8s %8s %8s %8s" % ("program", "technique", "mean", "stdev", "min", "max"))
         for (p, t), values in times.items():
             mean = statistics.mean(values)
             sd = statistics.stdev(values)
             w.writerow([p, t, len(values), "%.4f" % mean, "%.4f" % sd,
                         "%.4f" % min(values), "%.4f" % max(values)])
-            print("%-10s %-11s %8.4f %8.4f %8.4f %8.4f" % (p, t, mean, sd, min(values), max(values)))
+            print("%-10s %-13s %8.4f %8.4f %8.4f %8.4f" % (p, t, mean, sd, min(values), max(values)))
 
     print("written to", out)
 

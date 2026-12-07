@@ -36,7 +36,7 @@ pict src/test/resources/date/ct-model.txt /o:3 > src/test/resources/date/ct-3way
 PICT gives the same tables every time for the same model, so `git diff` should show no change.
 
 
-To measure the execution time of each test suite and of PICT (Python 3, JDK 11), give the number of runs and an output folder:
+To measure the execution time of each test suite, of all suites of a program together and of PICT (Python 3, JDK 11), give the number of runs and an output folder:
 
 ```
 python3 scripts/timing.py 10 OUTPUT_FOLDER
@@ -44,7 +44,7 @@ python3 scripts/timing.py 10 OUTPUT_FOLDER
 
 It writes `timing-raw.csv` (every run) and `timing-summary.csv` (mean, standard deviation, min, max). Test times are read from the surefire reports, so Maven start-up is not counted.
 
-To measure branch coverage (JaCoCo) and mutation score (PIT, DEFAULTS and ALL mutators) of each test suite, give an output folder:
+To measure branch coverage (JaCoCo) and mutation score (PIT, DEFAULTS and ALL mutators) of each test suite and of all suites of a program together, give an output folder:
 
 ```
 python3 scripts/scores.py OUTPUT_FOLDER
