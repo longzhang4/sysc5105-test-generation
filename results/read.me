@@ -1,0 +1,55 @@
+1. Raw Data
+
+This folder contains the test results used in my report. 
+You can find them under these two folders:
+
+before/ which contains test results before the improvement
+after/ which contains test results after the improvement
+
+For the improvement, I only added one more metamorphic relation in src/test/java/sysc5105/date/DateMTTest.java (commit 2df3a37). For dates in February, I change the year to another year that is also a leap year. I used 1900 and 2023 for non-leap years, and 2000 and 2024 for leap years.
+
+I did not change any other tests. So apart from the execution time, only two rows in scores-summary.csv are different, you can see date MT and date "all combined". The test count of "all combined" also changed because it includes DateMTTest. The execution time is slightly different for each row since I ran all the tests again.
+
+
+2. Test Suites
+
+Each program has five suites.
+
+  CP            QuadraticCPTest / DateConverterCPTest
+  CT 2-way      QuadraticCT2WayTest / DateCT2WayTest
+  CT 3-way      QuadraticCT3WayTest / DateCT3WayTest
+  MT            QuadraticMTTest / DateMTTest
+  all combined  the four classes above run together in one Maven run
+
+
+3. Measurement
+
+Execution time
+
+I ran each test suite 10 times with JaCoCo disabled. I got the execution time from the Surefire reports because I did not want to include the Maven startup time. For PICT, I measured the actual time from when it started to when it finished.
+
+Coverage and mutation score
+
+I ran each test suite once with JaCoCo to get the coverage results. Then I used PIT to do mutation testing with two sets of mutators. I counted a mutant as killed if its status was KILLED, TIMED_OUT, MEMORY_ERROR or RUN_ERROR.
+
+4. Regeneration
+
+First, go to the project root and make sure you are using JDK 11.
+
+export JAVA_HOME=$(/usr/libexec/java_home -v 11)
+
+To get the results after the improvement, just run the following commands with the current code:
+
+python3 scripts/timing.py 10 results/after
+python3 scripts/scores.py results/after
+
+To get the results before the improvement, I need to use the old version of DateMTTest.java from commit 67e0f07, which does not have MR4.
+
+git show 67e0f07:src/test/java/sysc5105/date/DateMTTest.java > src/test/java/sysc5105/date/DateMTTest.java
+python3 scripts/timing.py 10 results/before
+python3 scripts/scores.py results/before
+git checkout -- src/test/java/sysc5105/date/DateMTTest.java
+
+You should get the same test counts, coverage and mutation scores as mine. The execution times may be slightly different since the tests are run again.
+
+On my machine, timing.py takes around 2 minutes and scores.py takes around 4 minutes.
