@@ -1,0 +1,11 @@
+program,technique,tests,branches_covered,branches_total,branch_pct,pit_default_killed,pit_default_total,pit_default_pct,pit_all_killed,pit_all_total,pit_all_pct
+quadratic,CP,17,16,16,100.0,38,38,100.0,92,93,98.9
+quadratic,CT 2-way,18,15,16,93.8,33,38,86.8,82,93,88.2
+quadratic,CT 3-way,54,16,16,100.0,38,38,100.0,93,93,100.0
+quadratic,MT,375,13,16,81.2,26,38,68.4,59,93,63.4
+date,CP,38,42,42,100.0,33,34,97.1,135,139,97.1
+date,CT 2-way,102,41,42,97.6,26,34,76.5,119,139,85.6
+date,CT 3-way,464,41,42,97.6,31,34,91.2,132,139,95.0
+date,MT,792,31,42,73.8,11,34,32.4,48,139,34.5
+quadratic,all combined,464,16,16,100.0,38,38,100.0,93,93,100.0
+date,all combined,1396,42,42,100.0,33,34,97.1,135,139,97.1
