@@ -31,7 +31,9 @@ import org.junit.jupiter.params.provider.MethodSource;
  *   MR3  add 1 to the day, day 31 is skipped
  *        Seed error to after-change error,
  *        both valid to only DD changes in the output, it is one more
- *        
+ *   MR4  February only, change the year to the other year with the same leap status
+ *        Seed error to after-change error,
+ *        seed valid to after-change valid and only YYYY changes in the output
  *
  * Step 2. Seeds.
  *   Every year from {1900, 2000, 2023, 2024}, month from 01 to 12
@@ -78,6 +80,16 @@ class DateMTTest {
         return list;
     }
 
+    private static List<Object[]> seedsFeb() {
+        List<Object[]> list = new ArrayList<>();
+        for (String y : YEARS) {
+            for (String d : DAYS) {
+                list.add(new Object[] {y, "02", d});
+            }
+        }
+        return list;
+    }
+
     // run the converter
     private static String run(String input) {
         try {
@@ -112,6 +124,17 @@ class DateMTTest {
             case "2000": return "2023";
             case "2023": return "2024";
             case "2024": return "1900";
+            default: throw new IllegalArgumentException("unknown year " + y);
+        }
+    }
+
+    // the other year with the same leap status
+    private static String sameLeapYear(String y) {
+        switch (y) {
+            case "1900": return "2023";
+            case "2023": return "1900";
+            case "2000": return "2024";
+            case "2024": return "2000";
             default: throw new IllegalArgumentException("unknown year " + y);
         }
     }
@@ -175,5 +198,21 @@ class DateMTTest {
             assertEquals(d2 + seed.substring(2), change);
         }
         // seed valid and after-change error is allowed because the seed was the last day of the month
+    }
+
+    @ParameterizedTest
+    @MethodSource("seedsFeb")
+    public void mr4(String y, String m, String d) {
+        String y2 = sameLeapYear(y);
+        String seed = run(y + "-" + m + "-" + d);
+        String change = run(y2 + "-" + m + "-" + d);
+
+        if (seed.equals("ERROR")) {
+            // both years have the same February so both are errors
+            assertEquals("ERROR", change);
+        } else {
+            // only the year changes
+            assertEquals(seed.substring(0, 6) + y2, change);
+        }
     }
 }
