@@ -43,3 +43,11 @@ python3 scripts/timing.py 10 OUTPUT_FOLDER
 ```
 
 It writes `timing-raw.csv` (every run) and `timing-summary.csv` (mean, standard deviation, min, max). Test times are read from the surefire reports, so Maven start-up is not counted.
+
+To measure branch coverage (JaCoCo) and mutation score (PIT, DEFAULTS and ALL mutators) of each test suite, give an output folder:
+
+```
+python3 scripts/scores.py OUTPUT_FOLDER
+```
+
+It writes `scores-summary.csv` (one line per suite) and keeps the JaCoCo and PIT csv files of each suite in `jacoco/` and `pit/`. It takes about 3 minutes.
