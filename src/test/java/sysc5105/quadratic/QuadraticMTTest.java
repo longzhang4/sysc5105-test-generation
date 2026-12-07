@@ -27,11 +27,11 @@ import org.junit.jupiter.params.provider.MethodSource;
  * Metamorphic tests for QuadraticSolver.solve(a, b, c).
  *
  * Step 1. Metamorphic relations.
- *   MR1  (a, b, c) -> (k*a, k*b, k*c), k = 2
+ *   MR1  (a, b, c) to (k*a, k*b, k*c), k = 2
  *        the roots do not change
- *   MR2  (a, b, c) -> (a, -b, c)
+ *   MR2  (a, b, c) to (a, -b, c)
  *        every root changes sign, for complex roots only the real part
- *   MR5  (a, b, c) -> (a, s*b, s*s*c), s = 2
+ *   MR5  (a, b, c) to (a, s*b, s*s*c), s = 2
  *        every root is multiplied by s
  *
  * Step 2. Seeds.
