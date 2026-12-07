@@ -1,0 +1,121 @@
+program,technique,run,seconds
+quadratic,CP,1,0.0260
+quadratic,CP,2,0.0250
+quadratic,CP,3,0.0250
+quadratic,CP,4,0.0280
+quadratic,CP,5,0.0270
+quadratic,CP,6,0.0270
+quadratic,CP,7,0.0270
+quadratic,CP,8,0.0280
+quadratic,CP,9,0.0260
+quadratic,CP,10,0.0260
+quadratic,CT 2-way,1,0.0650
+quadratic,CT 2-way,2,0.0670
+quadratic,CT 2-way,3,0.0650
+quadratic,CT 2-way,4,0.0620
+quadratic,CT 2-way,5,0.0610
+quadratic,CT 2-way,6,0.0630
+quadratic,CT 2-way,7,0.0610
+quadratic,CT 2-way,8,0.0630
+quadratic,CT 2-way,9,0.0620
+quadratic,CT 2-way,10,0.0630
+quadratic,CT 3-way,1,0.0970
+quadratic,CT 3-way,2,0.0910
+quadratic,CT 3-way,3,0.0910
+quadratic,CT 3-way,4,0.0870
+quadratic,CT 3-way,5,0.0900
+quadratic,CT 3-way,6,0.0920
+quadratic,CT 3-way,7,0.0930
+quadratic,CT 3-way,8,0.0900
+quadratic,CT 3-way,9,0.0940
+quadratic,CT 3-way,10,0.0880
+quadratic,MT,1,0.1880
+quadratic,MT,2,0.1890
+quadratic,MT,3,0.1880
+quadratic,MT,4,0.1920
+quadratic,MT,5,0.1920
+quadratic,MT,6,0.1900
+quadratic,MT,7,0.1770
+quadratic,MT,8,0.1740
+quadratic,MT,9,0.1800
+quadratic,MT,10,0.1890
+date,CP,1,0.0370
+date,CP,2,0.0350
+date,CP,3,0.0350
+date,CP,4,0.0350
+date,CP,5,0.0360
+date,CP,6,0.0350
+date,CP,7,0.0350
+date,CP,8,0.0350
+date,CP,9,0.0370
+date,CP,10,0.0410
+date,CT 2-way,1,0.1210
+date,CT 2-way,2,0.1190
+date,CT 2-way,3,0.1180
+date,CT 2-way,4,0.1300
+date,CT 2-way,5,0.1320
+date,CT 2-way,6,0.1200
+date,CT 2-way,7,0.1190
+date,CT 2-way,8,0.1180
+date,CT 2-way,9,0.1210
+date,CT 2-way,10,0.1220
+date,CT 3-way,1,0.2260
+date,CT 3-way,2,0.2200
+date,CT 3-way,3,0.2130
+date,CT 3-way,4,0.2250
+date,CT 3-way,5,0.2230
+date,CT 3-way,6,0.2310
+date,CT 3-way,7,0.2160
+date,CT 3-way,8,0.2160
+date,CT 3-way,9,0.2150
+date,CT 3-way,10,0.2340
+date,MT,1,0.3050
+date,MT,2,0.2830
+date,MT,3,0.2840
+date,MT,4,0.2820
+date,MT,5,0.2840
+date,MT,6,0.2850
+date,MT,7,0.2800
+date,MT,8,0.2810
+date,MT,9,0.2860
+date,MT,10,0.2870
+quadratic,PICT 2-way,1,0.0105
+quadratic,PICT 2-way,2,0.0048
+quadratic,PICT 2-way,3,0.0047
+quadratic,PICT 2-way,4,0.0075
+quadratic,PICT 2-way,5,0.0057
+quadratic,PICT 2-way,6,0.0035
+quadratic,PICT 2-way,7,0.0035
+quadratic,PICT 2-way,8,0.0056
+quadratic,PICT 2-way,9,0.0034
+quadratic,PICT 2-way,10,0.0037
+quadratic,PICT 3-way,1,0.0030
+quadratic,PICT 3-way,2,0.0032
+quadratic,PICT 3-way,3,0.0028
+quadratic,PICT 3-way,4,0.0026
+quadratic,PICT 3-way,5,0.0030
+quadratic,PICT 3-way,6,0.0030
+quadratic,PICT 3-way,7,0.0028
+quadratic,PICT 3-way,8,0.0031
+quadratic,PICT 3-way,9,0.0029
+quadratic,PICT 3-way,10,0.0029
+date,PICT 2-way,1,0.0033
+date,PICT 2-way,2,0.0030
+date,PICT 2-way,3,0.0028
+date,PICT 2-way,4,0.0031
+date,PICT 2-way,5,0.0035
+date,PICT 2-way,6,0.0030
+date,PICT 2-way,7,0.0031
+date,PICT 2-way,8,0.0032
+date,PICT 2-way,9,0.0034
+date,PICT 2-way,10,0.0034
+date,PICT 3-way,1,0.0055
+date,PICT 3-way,2,0.0055
+date,PICT 3-way,3,0.0055
+date,PICT 3-way,4,0.0056
+date,PICT 3-way,5,0.0054
+date,PICT 3-way,6,0.0057
+date,PICT 3-way,7,0.0052
+date,PICT 3-way,8,0.0059
+date,PICT 3-way,9,0.0057
+date,PICT 3-way,10,0.0057

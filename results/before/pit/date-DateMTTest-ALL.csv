@@ -1,0 +1,139 @@
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator,dateConvert,38,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator,dateConvert,43,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#200]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator,dateConvert,43,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#247]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator,dateConvert,48,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr3(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#211]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator,dateConvert,48,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.ConstructorCallMutator,dateConvert,11,NO_COVERAGE,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.ConstructorCallMutator,dateConvert,16,NO_COVERAGE,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.ConstructorCallMutator,dateConvert,25,NO_COVERAGE,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.ConstructorCallMutator,dateConvert,34,NO_COVERAGE,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.ConstructorCallMutator,dateConvert,39,NO_COVERAGE,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.ConstructorCallMutator,dateConvert,44,NO_COVERAGE,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.ConstructorCallMutator,dateConvert,49,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#18]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,15,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,19,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,19,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,20,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,20,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,21,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,21,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#84]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,33,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,33,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,33,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,33,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,38,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,43,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,43,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,48,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,53,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,53,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#14]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,53,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#14]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,dateConvert,53,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#14]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,dateConvert,10,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,dateConvert,15,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,dateConvert,24,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,dateConvert,24,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,dateConvert,24,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,dateConvert,33,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,dateConvert,33,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,dateConvert,38,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,dateConvert,43,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,dateConvert,43,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,dateConvert,48,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,dateConvert,48,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr3(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#200]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,15,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,19,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#84]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,20,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#84]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,21,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#84]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,24,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,24,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,24,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,28,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,29,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,30,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,33,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,33,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,48,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,53,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#14]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,53,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#14]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,53,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#14]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,dateConvert,53,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#14]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,dateConvert,10,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,dateConvert,15,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,dateConvert,24,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,dateConvert,24,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,dateConvert,24,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,dateConvert,33,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,dateConvert,33,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,dateConvert,10,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,dateConvert,15,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,dateConvert,24,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,dateConvert,24,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,dateConvert,24,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,dateConvert,33,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,dateConvert,33,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE,dateConvert,38,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE,dateConvert,43,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE,dateConvert,43,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE,dateConvert,48,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE,dateConvert,48,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF,dateConvert,38,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF,dateConvert,43,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF,dateConvert,43,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF,dateConvert,48,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF,dateConvert,48,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.experimental.ArgumentPropagationMutator,dateConvert,48,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#200]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.experimental.ArgumentPropagationMutator,dateConvert,53,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#14]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.experimental.NakedReceiverMutator,dateConvert,19,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.experimental.NakedReceiverMutator,dateConvert,20,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.experimental.NakedReceiverMutator,dateConvert,21,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator,dateConvert,53,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#14]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,daysInMonth,58,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#12]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,daysInMonth,59,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,daysInMonth,59,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,daysInMonth,61,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#12]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,daysInMonth,61,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#102]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,daysInMonth,61,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#246]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,daysInMonth,61,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#246]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,daysInMonth,62,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,daysInMonth,64,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,daysInMonth,58,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#148]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,daysInMonth,59,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,daysInMonth,61,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#126]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,daysInMonth,61,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#228]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,daysInMonth,61,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#246]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,daysInMonth,61,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#246]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NonVoidMethodCallMutator,daysInMonth,59,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,daysInMonth,58,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,daysInMonth,59,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,daysInMonth,61,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,daysInMonth,61,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,daysInMonth,61,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,daysInMonth,61,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#246]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,daysInMonth,58,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr2(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#148]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,daysInMonth,59,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,daysInMonth,61,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#126]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,daysInMonth,61,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#228]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,daysInMonth,61,KILLED,"sysc5105.date.DateMTTest.[engine:junit-jupiter]/[class:sysc5105.date.DateMTTest]/[test-template:mr1(java.lang.String, java.lang.String, java.lang.String)]/[test-template-invocation:#246]"
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,daysInMonth,61,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator,daysInMonth,59,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator,daysInMonth,62,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator,daysInMonth,64,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.InlineConstantMutator,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.MathMutator,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF,isLeapYear,69,SURVIVED,none
+DateConverter.java,sysc5105.date.DateConverter,org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator,isLeapYear,69,SURVIVED,none
