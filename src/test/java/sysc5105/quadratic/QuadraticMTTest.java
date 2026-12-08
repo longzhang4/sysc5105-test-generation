@@ -31,7 +31,7 @@ import org.junit.jupiter.params.provider.MethodSource;
  *        the roots do not change
  *   MR2  (a, b, c) to (a, -b, c)
  *        every root changes sign, for complex roots only the real part
- *   MR5  (a, b, c) to (a, s*b, s*s*c), s = 2
+ *   MR3  (a, b, c) to (a, s*b, s*s*c), s = 2
  *        every root is multiplied by s
  *
  * Step 2. Seeds.
@@ -39,7 +39,7 @@ import org.junit.jupiter.params.provider.MethodSource;
  *
  * Step 3. Comparison.
  *   Each test solves the seed and the seed after the change and compares the two results.
- *   MR1: 125 tests, MR2: 125 tests, MR5: 125 tests.
+ *   MR1: 125 tests, MR2: 125 tests, MR3: 125 tests.
  */
 class QuadraticMTTest {
 
@@ -138,7 +138,7 @@ class QuadraticMTTest {
 
     @ParameterizedTest
     @MethodSource("seedsWithS")
-    public void mr5(double a, double b, double c, double s) {
+    public void mr3(double a, double b, double c, double s) {
         QuadraticResult seed = QuadraticSolver.solve(a, b, c);
         QuadraticResult follow = QuadraticSolver.solve(a, s * b, s * s * c);
 
