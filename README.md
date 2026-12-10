@@ -4,7 +4,8 @@
 
 - JDK 11 (tested with Eclipse Temurin 11.0.32)
 - Maven is not needed, the wrapper `./mvnw` downloads Maven 3.10.2
-- PICT, only to regenerate the combinatorial test tables (macOS: `brew install pict`)
+- PICT, to regenerate the combinatorial test tables and to run `scripts/timing.py` (macOS: `brew install pict`)
+- Python 3, to run the two scripts in `scripts/`
 
 ## Tool versions
 
@@ -36,7 +37,7 @@ pict src/test/resources/date/ct-model.txt /o:3 > src/test/resources/date/ct-3way
 PICT gives the same tables every time for the same model, so `git diff` should show no change.
 
 
-To measure the execution time of each test suite, of all suites of a program together and of PICT (Python 3, JDK 11), give the number of runs and an output folder:
+To measure the execution time of each test suite, of all suites of a program together and of PICT (Python 3, JDK 11, PICT must be installed), give the number of runs and an output folder:
 
 ```
 python3 scripts/timing.py 10 OUTPUT_FOLDER
@@ -51,3 +52,7 @@ python3 scripts/scores.py OUTPUT_FOLDER
 ```
 
 It writes `scores-summary.csv` (one line per suite) and keeps the JaCoCo and PIT csv files of each suite in `jacoco/` and `pit/`. It takes about 3 minutes.
+
+## Results
+
+The raw data used in the report is in `results/`. See `results/read.me` for what is in `before/` and `after/`, how the numbers were measured and how to regenerate them.
